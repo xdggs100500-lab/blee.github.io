@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blee</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background video -->
+    <div id="video-container"></div>
+
+    <!-- Centered content -->
+    <div class="content">
+        <h1>would you mind if i talk with you miss?</h1>
+
+        <div class="buttons">
+            <button class="yes">Yes</button>
+            <button class="no">No</button>
+        </div>
+    </div>
+
+    <!-- Popup message -->
+    <div id="popup">pls??? click yes cause imissyou po :(</div>
+
+    <!-- Bear (shown on YES hover) -->
+    <div id="bear">🐻</div>
+
+
+
+    <!-- Next screen (off-canvas, slides in after clicking YES) -->
+    <div id="next-screen" aria-hidden="true">
+        <!-- background video container (full-bleed, placed here so it's not constrained) -->
+        <div id="next-video-container" aria-hidden="true"></div>
+
+        <!-- final full-screen background shown after Continue -->
+        <div id="final-bg" aria-hidden="true">
+            <button id="final-back-btn" class="final-back-btn">← Back</button>
+            <!-- rope with hanging text boards -->
+            <div id="rope-container" aria-hidden="true">
+                <div class="rope"></div>
+                <div class="hanging-boards">
+                    <div class="board" data-board="1">
+                        <div class="board-title">for my cheskulet:P</div>
+                        <div class="board-content" style="display:none;">Thank you for coming into my life, legit, di ko alam kung nasaan ako ngayon kung wala ka. Sobrang dami mong binago sa’kin in the best way possible, from how I see things to how I handle life, and I’m so grateful for that. Kahit minsan magulo, kahit may tampuhan, kahit may days na parang ang bigat ng lahat, ikaw pa rin yung pinipili ko, ikaw pa rin yung safe place ko. You make me feel seen, heard, and appreciated, yung tipong kahit tahimik lang tayo, okay na ako. Ang dami kong realizations dahil sa’yo, and isa dun is how lucky I am to have someone like you in my life. Hindi perfect lahat, pero tunay, at sobra-sobra na yun para sa’kin. I love you so much, sobra, more than words can explain, and I hope you know na araw-araw kitang pinapahalagahan, pinipili, at minamahal—no cap, from the bottom of my heart. nag karon lng tayo ng prob thats why ganito tayo ngayon haha.</div>
+                    </div>
+                    <div class="board" data-board="2">
+                        <div class="board-title">Sorry kulet:P</div>
+                        <div class="board-content" style="display:none;">sorry kung naging toxic tayo sa isa’t isa, alam ko na may mga moments na pareho tayong nasaktan at napagod. hindi ko dinidiscount yung mga mali ko, kasi alam kong may mga pagkakataon na nadala ako ng emotions at hindi naging maayos yung mga nasabi at nagawa ko. nagsisisi ako sa mga bagay na yun, legit. hindi ko sinasabing madali, pero gusto ko sana malaman mo na handa akong magbago at matuto, hindi lang para sa’yo kundi para sa sarili ko rin. sana pwede pa nating pag-usapan lahat nang maayos, sana magkaayos pa tayo at maibalik kahit unti-unti yung kung ano yung meron tayo dati. umaasa pa rin ako na pwede pa, na pwede pa tayong mag-ayos, mag-intindihan, at kung papalarin, magbalikan. ikaw pa rin yung mahalaga sa’kin, totoo yun.</div>
+                    </div>
+                    <div class="board" data-board="3">
+                        <div class="board-title">for my cheskulet:P</div>
+                        <div class="board-content" style="display:none;">Hey Bebii iloveyousomuchh im sorry if i did something wrong or made the wrong desicion.. yeah it hurt me po like legit. na sinabi mo ayaw mo muna ng rs but i have something with you. im sorry if i controlled you so much i dont know how to forgive myself for the mistakes i did  i hope we healed together na mag kasama tayo i want it to be fix sana po mag bago papo ung mind nyo ik you still want me but yun nga you want to focus on your school i respect that thats why im gonna wait you mybabyyyyy hehehe iloveyouuuusomuchhh di ko alam pano ako makakapag thankyou sayo ng marami basta iloveyouusomuchh and thankyou for coming into my life im so happy that you came into mylife po hehehe iloveyouuuuuuuu sana sa dulo tayo parin po mag kasama..BLEEEE</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="next-inner">
+            <h2>So your interested hmm:></h2>
+
+                <div class="garden" id="garden">
+                    <!-- Replaced flowers with stylized text fonts centered -->
+                    <div class="text-flowers">
+                        <div id="main-text" class="big-text" aria-hidden="true">ILOVEYOU</div>
+                        <div id="sub-text" class="sub-text" aria-hidden="true">PRETTY</div>
+                    </div>
+                </div>
+
+                <!-- burst layer removed (no particles) -->
+
+                <div id="after-msg" class="after-msg" aria-hidden="true">
+                    <p>Click Continue pretty:P</p>
+                    <button id="continue-btn">Continue</button>
+                </div>
+
+                <div class="controls">
+                    <button id="back-btn">Go Back</button>
+                </div>
+        </div>
+    </div>
+
+    <!-- YouTube API -->
+    <script src="https://www.youtube.com/iframe_api"></script>
+
+    <script>
+        let player;
+
+        function onYouTubeIframeAPIReady() {
+            player = new YT.Player('video-container', {
+                videoId: 'K0dkdCmodo4',
+                playerVars: {
+                    autoplay: 1,
+                    mute: 1,
+                    controls: 0,
+                    modestbranding: 1,
+                    rel: 0,
+                    showinfo: 0,
+                    playsinline: 1,
+                    loop: 1,
+                    playlist: 'K0dkdCmodo4'
+                }
+            });
+        }
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
